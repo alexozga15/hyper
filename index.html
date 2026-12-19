@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Copybot · Multi-Venue</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./v6.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">C</span><div><h1>Copybot</h1><p>Multi-Venue</p></div></div>
+      <div class="mast-actions"><span class="badge">Лише читання</span><button id="refresh" type="button">Оновити</button></div>
+    </header>
+    <p id="published" class="notice publication" hidden></p>
+    <div id="error" class="notice danger" role="status" hidden></div>
+    <section id="summary" aria-label="Зведення портфеля"></section>
+    <nav id="tabs" aria-label="Дашборд"></nav>
+    <section id="experiments"><p class="empty">Завантаження…</p></section>
+  </main>
+</body>
+</html>
