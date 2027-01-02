@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101116">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Copybot · Портфель</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./v6.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header><div class="masthead">
+    <div class="brand">
+      <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path fill="#ada1ff" d="M1 22 12 4h8L9 22z"/><path fill="#7d6df4" d="M10 28 24.7 4h6.2L16.3 28z"/><path fill="#c5beff" d="m20 28 7-11 4 6-3 5z"/></svg>
+      Copybot
+    </div>
+    <nav id="tabs" aria-label="Дашборд"></nav>
+    <div class="mast-actions"><span id="published"></span><button id="refresh" type="button" aria-label="Оновити дані" title="Оновити дані"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10a8 8 0 1 0-1.6 7M20 4v6h-6"/></svg></button></div>
+  </div></header>
+  <main>
+    <div id="error" class="notice danger" role="status" hidden></div>
+    <section id="summary" aria-label="Стан даних"></section>
+    <section id="experiments"><p class="empty">Завантаження…</p></section>
+  </main>
+</body></html>
